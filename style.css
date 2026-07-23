@@ -1,0 +1,60 @@
+@layer base;
+
+@layer base {
+    :root {
+        --color-blue: hsl(215, 51%, 70%);
+        --color-cyan: hsl(178, 100%, 50%);
+        --color-main-bg: hsl(217, 54%, 11%);
+        --color-card-bg: hsl(216, 50%, 16%);
+        --color-line: hsl(215, 32%, 27%);
+        --color-white: hsl(0, 0%, 100%);
+
+        --ff-base: "Outfit", sans-serif;
+
+        --fs-base: calc(18 / 16 * 1rem);
+        --fs-ratio: 1.25;
+
+        /* getting font sizes */
+        --fs-sm: calc(var(--fs-base) / var(--fs-ratio));
+        --fs-md: var(--fs-base);
+        --fs-lg: calc(var(--fs-md) * var(--fs-ratio));
+        --fs-xl: calc(var(--fs-lg) * var(--fs-ratio));
+        --fs-xxl: calc(var(--fs-xl) * var(--fs-ratio));
+
+        /* creating space */
+
+        /* Base Spacing Unit */
+        --spacing-unit: 0.25rem; /* 4px based on 16px root */
+
+        /* Multipliers */
+        --space-0: 0px;
+        --space-1: calc(var(--spacing-unit) * 1);
+        --space-2: calc(var(--spacing-unit) * 2);
+        --space-3: calc(var(--spacing-unit) * 3);
+        --space-4: calc(var(--spacing-unit) * 4);
+        --space-5: calc(var(--spacing-unit) * 6);
+        --space-6: calc(var(--spacing-unit) * 8);
+        --space-7: calc(var(--spacing-unit) * 12);
+        --space-8: calc(var(--spacing-unit) * 16);
+    }
+
+    *,
+    *::after,
+    *::before {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        min-height: 100vh;
+        display: grid;
+        grid-template-rows: 1fr auto;
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        object-fit: cover;
+    }
+}
